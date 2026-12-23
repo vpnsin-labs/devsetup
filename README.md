@@ -84,16 +84,16 @@ npx @vpnsin-labs/devsetup --ollama
 
 ## Profiles
 
-| Profile        | Automatically installed | Optional (prompted)                                                                                                                                |
-| -------------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **essentials** | git                     | VS Code, Notepad++ (Windows), GitHub Desktop, GitHub CLI, Google Chrome, VLC, 7-Zip (Windows), PowerToys (Windows), Obsidian                       |
-| **bootcamp**   | git, fnm, Node.js LTS   | VS Code, GitHub CLI, Postman — a lean first-time setup, no Docker/WSL2                                                                             |
-| **js**         | git, fnm, Node.js LTS   | pnpm, GitHub CLI, VS Code, Bun, GitHub Desktop, Windows Terminal                                                                                   |
-| **web**        | git, fnm, Node.js LTS   | pnpm, GitHub CLI, VS Code, Bun, WSL 2 (Windows), Docker, Supabase CLI, MongoDB, Postman, GitHub Desktop                                            |
-| **mobile**     | git, fnm, Java 17       | VS Code, Xcode CLI, Android Studio, Watchman, CocoaPods, Flutter                                                                                   |
-| **backend**    | git, fnm, jq            | pnpm, GitHub CLI, VS Code, WSL 2 (Windows), Docker, MongoDB, Supabase CLI, Postgres, Redis, AWS CLI, direnv, kubectl, minikube, Helm, k9s, Postman |
-| **devops**     | git                     | WSL 2 (Windows), Docker, jq, AWS CLI, kubectl, minikube, Helm, k9s                                                                                 |
-| **full-stack** | git, fnm, jq, Java 17   | everything above                                                                                                                                   |
+| Profile        | Automatically installed | Optional (prompted)                                                                                                                       |
+| -------------- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| **essentials** | git                     | VS Code, Notepad++ (Windows), GitHub Desktop, GitHub CLI, Google Chrome, VLC, 7-Zip (Windows), PowerToys (Windows), Obsidian              |
+| **bootcamp**   | git, fnm, Node.js LTS   | VS Code, GitHub CLI, Postman — a lean first-time setup, no Docker/WSL2                                                                    |
+| **js**         | git, fnm, Node.js LTS   | pnpm, GitHub CLI, VS Code, Bun, GitHub Desktop, Windows Terminal                                                                          |
+| **web**        | git, fnm, Node.js LTS   | pnpm, GitHub CLI, VS Code, Bun, WSL 2 (Windows), Docker, Supabase CLI, MongoDB, Postman, GitHub Desktop                                   |
+| **mobile**     | git, fnm, Java 17       | VS Code, Xcode CLI, Android Studio, Watchman, CocoaPods, Flutter                                                                          |
+| **backend**    | git, fnm, jq            | pnpm, GitHub CLI, VS Code, WSL 2 (Windows), Docker, MongoDB, Supabase CLI, Postgres, Redis, direnv, kubectl, minikube, Helm, k9s, Postman |
+| **devops**     | git                     | WSL 2 (Windows), Docker, jq, AWS CLI, Azure CLI, Terraform, Pulumi, kubectl, minikube, Helm, k9s                                          |
+| **full-stack** | git, fnm, jq, Java 17   | everything above                                                                                                                          |
 
 ## Doctor
 

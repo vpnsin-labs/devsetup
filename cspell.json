@@ -5,6 +5,7 @@
   "words": [
     "autocrlf",
     "awscli",
+    "azurecli",
     "bitnami",
     "bun",
     "cafile",
@@ -40,6 +41,7 @@
     "npmrc",
     "notepadpp",
     "ollama",
+    "Pulumi",
     "bootcamp",
     "notepadplusplus",
     "nvmrc",
