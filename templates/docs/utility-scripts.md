@@ -238,6 +238,62 @@ aws sts get-caller-identity  # verify which account you're using
 
 ---
 
+## Azure CLI
+
+```bash
+az login                                  # interactive login
+az account list --output table            # list subscriptions
+az account set --subscription "SUB_ID"    # select subscription
+az account show --output table            # verify active subscription
+az group list --output table              # list resource groups
+az resource list --output table           # list Azure resources
+az vm list --output table                 # list virtual machines
+az storage account list --output table    # list storage accounts
+az aks list --output table                # list AKS clusters
+az version                                # verify Azure CLI version
+```
+
+---
+
+## Terraform Commands
+
+```bash
+terraform version                         # verify installation
+terraform init                            # initialize working directory
+terraform fmt                             # format Terraform files
+terraform validate                        # validate configuration
+terraform plan                            # preview infrastructure changes
+terraform apply                           # apply infrastructure changes
+terraform output                          # display outputs
+terraform state list                      # list managed resources
+terraform workspace list                  # list workspaces
+terraform workspace select dev            # select dev workspace
+terraform destroy                         # destroy managed infrastructure
+```
+
+### Note: terraform destroy is destructive. Run it only when you intend to remove the infrastructure managed by the configuration
+
+---
+
+## Pulumi Commands
+
+```bash
+
+pulumi version                            # verify installation
+pulumi login                              # authenticate to Pulumi backend
+pulumi new azure-typescript               # create Azure TypeScript project
+pulumi stack ls                           # list stacks
+pulumi stack select dev                   # select development stack
+pulumi config set azure-native:location uksouth  # set Azure region
+pulumi preview                            # preview infrastructure changes
+pulumi up                                 # deploy infrastructure
+pulumi stack output                       # display stack outputs
+pulumi refresh                            # reconcile state with cloud
+pulumi destroy                            # destroy managed infrastructure
+```
+
+---
+
 ## Proxy helpers (from `.zshrc` template)
 
 ```bash

@@ -135,19 +135,48 @@ $env:MY_VAR
 
 ## Common environment variables
 
-| Variable | Purpose | Example |
-| -------- | ------- | ------- |
-| `NODE_ENV` | App environment mode | `development` / `production` |
-| `PORT` | HTTP server port | `3000` |
-| `DATABASE_URL` | Database connection string | `mongodb://localhost:27017/db` |
-| `REDIS_URL` | Redis connection string | `redis://localhost:6379` |
-| `API_BASE_URL` | Backend API URL | `http://localhost:4000` |
-| `JAVA_HOME` | JDK installation path | `/opt/homebrew/opt/temurin@17/libexec` |
-| `ANDROID_HOME` | Android SDK path | `~/Library/Android/sdk` |
-| `NODE_EXTRA_CA_CERTS` | Extra CA certs for Node.js TLS | `/path/to/zscaler-ca.pem` |
-| `AWS_PROFILE` | AWS CLI named profile | `dev` |
-| `KUBECONFIG` | Kubernetes config file | `~/.kube/config` |
-| `DOCKER_HOST` | Docker daemon socket | `unix:///var/run/docker.sock` |
+|             Variable            |                          Purpose                         |                             Example                            |   |   |
+|:-------------------------------:|:--------------------------------------------------------:|:--------------------------------------------------------------:|---|---|
+|         **Application**         |                                                          |                                                                |   |   |
+| NODE_ENV                        | Node.js application environment                          | development / production                                       |   |   |
+| PORT                            | Application HTTP port                                    | 3000                                                           |   |   |
+| DATABASE_URL                    | Database connection string                               | mongodb://localhost:27017/db                                   |   |   |
+| REDIS_URL                       | Redis connection string                                  | redis://localhost:6379                                         |   |   |
+| API_BASE_URL                    | Backend API URL                                          | <http://localhost:4000>                                        |   |   |
+| JAVA_HOME                       | JDK installation directory                               | /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home |   |   |
+| ANDROID_HOME                    | Android SDK installation directory                       | /Users/username/Library/Android/sdk                            |   |   |
+| NODE_EXTRA_CA_CERTS             | Additional trusted CA certificates for Node.js           | /path/to/zscaler-ca.pem                                        |   |   |
+|           **AWS CLI**           |                                                          |                                                                |   |   |
+| AWS_PROFILE                     | AWS CLI named profile                                    | dev                                                            |   |   |
+| AWS_REGION                      | Default AWS region                                       | eu-west-2                                                      |   |   |
+| AWS_DEFAULT_OUTPUT              | Default AWS CLI output format                            | json                                                           |   |   |
+|          **Azure CLI**          |                                                          |                                                                |   |   |
+| AZURE_CONFIG_DIR                | Azure CLI configuration directory                        | /home/user/.azure-dev                                          |   |   |
+| AZURE_DEFAULTS_GROUP            | Default Azure resource group                             | rg-development                                                 |   |   |
+| AZURE_DEFAULTS_LOCATION         | Default Azure region                                     | uksouth                                                        |   |   |
+| **Terraform**                   |                                                          |                                                                |   |   |
+| TF_WORKSPACE                    | Select Terraform workspace                               | dev                                                            |   |   |
+| TF_VAR_environment              | Set Terraform input variable named environment           | dev                                                            |   |   |
+| TF_LOG                          | Terraform logging level                                  | INFO / DEBUG / TRACE                                           |   |   |
+| TF_LOG_PATH                     | Terraform log output file                                | /tmp/terraform.log                                             |   |   |
+| TF_CLI_CONFIG_FILE              | Terraform CLI configuration file                         | /home/user/.terraformrc                                        |   |   |
+| TF_PLUGIN_CACHE_DIR             | Terraform provider plugin cache directory                | /home/user/.terraform.d/plugin-cache                           |   |   |
+| TF_IN_AUTOMATION                | Enable automation-friendly Terraform behaviour           | true                                                           |   |   |
+|            **Pulumi**           |                                                          |                                                                |   |   |
+| PULUMI_HOME                     | Pulumi home and configuration directory                  | /home/user/.pulumi                                             |   |   |
+| PULUMI_BACKEND_URL              | Pulumi state backend URL                                 | file:///home/user/pulumi-state                                 |   |   |
+| PULUMI_ACCESS_TOKEN             | Pulumi Cloud authentication token                        | <secret>                                                       |   |   |
+| PULUMI_CONFIG_PASSPHRASE        | Passphrase for local secrets encryption                  | <secret>                                                       |   |   |
+| PULUMI_SKIP_UPDATE_CHECK        | Disable automatic update checks                          | true                                                           |   |   |
+| **Azure Authentication (tf)**   |                                                          |                                                                |   |   |
+| ARM_SUBSCRIPTION_ID             | Azure subscription ID                                    | <subscription-id>                                              |   |   |
+| ARM_TENANT_ID                   | Microsoft Entra tenant ID                                | <tenant-id>                                                    |   |   |
+| ARM_CLIENT_ID                   | Azure application/client ID                              | <client-id>                                                    |   |   |
+| ARM_CLIENT_SECRET               | Azure service principal secret                           | <secret>                                                       |   |   |
+| ARM_USE_OIDC                    | Enable OIDC authentication for supported Azure providers | true                                                           |   |   |
+|     **Docker & Kubernetes**     |                                                          |                                                                |   |   |
+| KUBECONFIG                      | Kubernetes configuration file                            | /home/user/.kube/config                                        |   |   |
+| DOCKER_HOST                     | Docker daemon endpoint                                   | unix:///var/run/docker.sock                                    |   |   |
 
 ---
 

@@ -93,8 +93,8 @@ ${c.bold('Tool profiles:')}
   --js           git, fnm, Node.js LTS, pnpm, VS Code, GitHub CLI
   --web          JS tools + Docker, Supabase, MongoDB, Postman
   --mobile       Xcode CLI, Java, Android Studio, CocoaPods, Flutter
-  --backend      Docker, MongoDB, Supabase, Postgres, Redis, Kubernetes, AWS CLI
-  --devops       Docker, Kubernetes (kubectl, minikube, helm, k9s), AWS CLI
+  --backend      Docker, MongoDB, Supabase, Postgres, Redis, Kubernetes
+  --devops       Docker, Kubernetes (kubectl, minikube, helm, k9s), AWS CLI, Azure CLI, Terraform, Pulumi
   --full-stack   everything above combined
 
 ${c.bold('Check & fix:')}
