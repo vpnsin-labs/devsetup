@@ -271,7 +271,8 @@ terraform workspace select dev            # select dev workspace
 terraform destroy                         # destroy managed infrastructure
 ```
 
-Note: terraform destroy is destructive. Run it only when you intend to remove the infrastructure managed by the configuration
+### Note: terraform destroy is destructive. Run it only when you intend to remove the infrastructure managed by the configuration
+
 ---
 
 ## Pulumi Commands

@@ -142,7 +142,7 @@ $env:MY_VAR
 | PORT                            | Application HTTP port                                    | 3000                                                           |   |   |
 | DATABASE_URL                    | Database connection string                               | mongodb://localhost:27017/db                                   |   |   |
 | REDIS_URL                       | Redis connection string                                  | redis://localhost:6379                                         |   |   |
-| API_BASE_URL                    | Backend API URL                                          | <http://localhost:4000>                                          |   |   |
+| API_BASE_URL                    | Backend API URL                                          | <http://localhost:4000>                                        |   |   |
 | JAVA_HOME                       | JDK installation directory                               | /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home |   |   |
 | ANDROID_HOME                    | Android SDK installation directory                       | /Users/username/Library/Android/sdk                            |   |   |
 | NODE_EXTRA_CA_CERTS             | Additional trusted CA certificates for Node.js           | /path/to/zscaler-ca.pem                                        |   |   |
@@ -154,7 +154,7 @@ $env:MY_VAR
 | AZURE_CONFIG_DIR                | Azure CLI configuration directory                        | /home/user/.azure-dev                                          |   |   |
 | AZURE_DEFAULTS_GROUP            | Default Azure resource group                             | rg-development                                                 |   |   |
 | AZURE_DEFAULTS_LOCATION         | Default Azure region                                     | uksouth                                                        |   |   |
-|            **Terraform**          |                                                          |                                                                |   |   |
+| **Terraform**                   |                                                          |                                                                |   |   |
 | TF_WORKSPACE                    | Select Terraform workspace                               | dev                                                            |   |   |
 | TF_VAR_environment              | Set Terraform input variable named environment           | dev                                                            |   |   |
 | TF_LOG                          | Terraform logging level                                  | INFO / DEBUG / TRACE                                           |   |   |
@@ -168,7 +168,7 @@ $env:MY_VAR
 | PULUMI_ACCESS_TOKEN             | Pulumi Cloud authentication token                        | <secret>                                                       |   |   |
 | PULUMI_CONFIG_PASSPHRASE        | Passphrase for local secrets encryption                  | <secret>                                                       |   |   |
 | PULUMI_SKIP_UPDATE_CHECK        | Disable automatic update checks                          | true                                                           |   |   |
-| **Azure Authentication (Terraform)** |                                                     |                                                                |   |   |
+| **Azure Authentication (tf)**   |                                                          |                                                                |   |   |
 | ARM_SUBSCRIPTION_ID             | Azure subscription ID                                    | <subscription-id>                                              |   |   |
 | ARM_TENANT_ID                   | Microsoft Entra tenant ID                                | <tenant-id>                                                    |   |   |
 | ARM_CLIENT_ID                   | Azure application/client ID                              | <client-id>                                                    |   |   |
